@@ -17,6 +17,7 @@
 ![Demonstração do Dashboard](images/Segmentador.png)
 ![Demonstração do Dashboard](images/Trimestre.png)
 ![Demonstração Interativa do Dashboard](images/Dashboard-demo.gif)
+
 📥 **Arquivo do Power BI:** [Dashboard.pbix](https://github.com/Lusmila-Perez/Centro-Controle-Vendas-360-Retail/raw/main/Dashboard.pbix) *(requiere Power BI Desktop, disponible para Windows)* 
 ---
 
