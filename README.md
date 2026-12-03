@@ -17,6 +17,7 @@
 ![Demonstração do Dashboard](images/Segmentador.png)
 ![Demonstração do Dashboard](images/Trimestre.png)
 ![Demonstração Interativa do Dashboard](images/Dashboard-demo.gif)
+📥 **Arquivo do Power BI:** [Dashboard.pbix](https://github.com/Lusmila-Perez/Centro-Controle-Vendas-360-Retail/raw/main/Dashboard.pbix) *(requiere Power BI Desktop, disponible para Windows)* 
 ---
 
 ## 🎯 Cenário de Análise e Objetivos
@@ -128,11 +129,6 @@ Com o percentual acumulado, é possível identificar os clientes que concentram 
 - **ETL:** Excel, Power Query
 - **Modelagem e Cálculos:** Power BI Desktop, DAX
 - **Visualização:** Power BI (dashboards e relatórios interativos)
-
-## 🔜 Próximos passos
-
-- Publicar o arquivo `.pbix` 
-- Adicionar o dataset (Excel) utilizado no projeto 
 
 ---
 
@@ -255,8 +251,3 @@ Con el porcentaje acumulado se identifican los clientes que concentran hasta el 
 - **ETL:** Excel, Power Query
 - **Modelado y Cálculos:** Power BI Desktop, DAX
 - **Visualización:** Power BI (dashboards y reportes interactivos)
-
-## 🔜 Próximos pasos
-
-- Publicar el archivo `.pbix` 
-- Agregar el dataset (Excel) utilizado en el proyecto
