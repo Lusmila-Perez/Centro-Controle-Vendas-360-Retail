@@ -54,7 +54,7 @@ O modelo foi organizado de forma modular: tabela de dados tratados pós-ETL, dim
 
 ### 2. Dimensão Temporal
 
-- **`DIN_Calendario`:** tabela de datas criada para suportar a inteligência temporal (*Time Intelligence*), as análises YoY/MoM e a mudança de granularidade (trimestre, mês e semana).
+- **`DIM_Calendario`:** tabela de datas criada para suportar a inteligência temporal (*Time Intelligence*), as análises YoY/MoM e a mudança de granularidade (trimestre, mês e semana).
 
 ### 3. Organização das Medidas DAX (Tabelas Temáticas)
 
@@ -74,13 +74,13 @@ Estas são as medidas que melhor representam a lógica do modelo. O faturamento 
 
 ```dax
 Ventas_totales_ly =
-CALCULATE([ventas_totales], SAMEPERIODLASTYEAR(DIN_Calendario[Fecha]))
+CALCULATE([ventas_totales], SAMEPERIODLASTYEAR(DIM_Calendario[Fecha]))
 
 Crecimiento_yoy =
 DIVIDE([ventas_totales] - [Ventas_totales_ly], [Ventas_totales_ly], 0)
 ```
 
-> O crescimento mensal (MoM) segue a mesma lógica, usando `DATEADD(DIN_Calendario[Fecha], -1, MONTH)` para obter o mês anterior. As visões **trimestral, mensal e semanal** usam a mesma medida `ventas_totales`: a granularidade muda conforme os campos da `DIN_Calendario` utilizados em cada visual.
+> O crescimento mensal (MoM) segue a mesma lógica, usando `DATEADD(DIM_Calendario[Fecha], -1, MONTH)` para obter o mês anterior. As visões **trimestral, mensal e semanal** usam a mesma medida `ventas_totales`: a granularidade muda conforme os campos da `DIM_Calendario` utilizados em cada visual.
 
 ### 💰 Análise de Pareto (80/20): ranking e acumulado de clientes
 
