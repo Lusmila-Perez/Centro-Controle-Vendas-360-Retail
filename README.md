@@ -18,7 +18,7 @@
 ![Demonstração do Dashboard](images/Trimestre.png)
 ![Demonstração Interativa do Dashboard](images/Dashboard-demo.gif)
 
-📥 **Arquivo do Power BI:** [Dashboard.pbix](https://github.com/Lusmila-Perez/Centro-Controle-Vendas-360-Retail/raw/main/Dashboard.pbix) *(requiere Power BI Desktop, disponible para Windows)* 
+📥 **Arquivo do Power BI:** [Dashboard.pbix](https://github.com/Lusmila-Perez/Centro-Controle-Vendas-360-Retail/raw/main/Dashboard.pbix) *(requer o Power BI Desktop, disponível para Windows)*
 ---
 
 ## 🎯 Cenário de Análise e Objetivos
@@ -141,6 +141,8 @@ Com o percentual acumulado, é possível identificar os clientes que concentram 
 > Desarrollado para aplicar, en la práctica, modelado de datos, DAX, inteligencia temporal y la Ley de Pareto (80/20) en un escenario de retail. Forma parte de mi portafolio en construcción.
 
 (Capturas y demo interactiva: ver sección en portugués más arriba.)
+
+📥 **Archivo de Power BI:** [Dashboard.pbix](https://github.com/Lusmila-Perez/Centro-Controle-Vendas-360-Retail/raw/main/Dashboard.pbix) *(requiere Power BI Desktop, disponible para Windows)*
 
 ---
 
